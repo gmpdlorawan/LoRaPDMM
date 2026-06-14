@@ -17,8 +17,8 @@ Métriques principales : latence de handover (Lh) et taux de livraison des paque
 1. **Cloner le dépôt (GitHub)**
 
 ```bash
-git clone https://github.com/gmpdlorawan/GMPD_LORAWAN.git
-cd GMPD_LORAWAN
+git clone https://github.com/gmpdlorawan/LoRaPDMM.git
+cd LoRaPDMM
 ```
 
 2. **Installer Python et pip**
